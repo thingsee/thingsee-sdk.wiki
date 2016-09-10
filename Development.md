@@ -24,14 +24,8 @@ make
 
 # Debug
 ## Install eclipse
-```
-sudo apt install eclipse-cdt
-```
 
 ## Eclipse and JTAG
-```
-sudo apt install openocd
-```
 
 ## Serial console
 
