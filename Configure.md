@@ -10,7 +10,7 @@
 	$ sudo make install
 	$ sudo ldconfig
 
-### Configure 
+### Configure
 
 	$ make menuconfig
 
@@ -26,7 +26,7 @@ Save to .config and Exit
 	$ cp -rp configs/haltian-tsone/retail configs/haltian-tsone/jtag
 	$ cp .config configs/haltian-tsone/jtag/defconfig
 
-### Compile 
+### Compile
 
 	$ cd tools
 	$ ./configure.sh haltian-tsone/jtag

@@ -20,9 +20,9 @@ Connect JTAG debugger to Thingsee as in picture below:
 
 Check the test point specification from [Thingsee One hardware specification](https://thingsee.zendesk.com/hc/en-us/articles/203960101-Thingsee-One-Hardware-specification)
 
-- FTDI USB to UART adapted cable [TTL-232R-3V3](http://www.ftdichip.com/Products/Cables/USBTTLSerial.htm) 
+- FTDI USB to UART adapted cable [TTL-232R-3V3](http://www.ftdichip.com/Products/Cables/USBTTLSerial.htm)
 
-Check the cable pin order in the [TTL-232R cable datasheet](http://www.ftdichip.com/Support/Documents/DataSheets/Cables/DS_TTL-232R_CABLES.pdf) 
+Check the cable pin order in the [TTL-232R cable datasheet](http://www.ftdichip.com/Support/Documents/DataSheets/Cables/DS_TTL-232R_CABLES.pdf)
 
 > TODO Insert picture here
 

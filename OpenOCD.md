@@ -2,7 +2,7 @@
 
 ### Download
 
-	$ sudo apt install libtool build-essential autoconf libftdi-dev libftdi1-2 libusb-1.0.0	
+	$ sudo apt install libtool build-essential autoconf libftdi-dev libftdi1-2 libusb-1.0.0
 	$ git clone git://git.code.sf.net/p/openocd/code openocd-code
 
 ### Compile

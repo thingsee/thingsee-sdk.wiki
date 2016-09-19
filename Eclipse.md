@@ -54,11 +54,11 @@ Type "GNU ARM Eclipse" in the find field
 
 Click **Install** to install the GNU ARM Eclipse plugin
 
-![](images/Eclipse_Marketplace_016.png) 
+![](images/Eclipse_Marketplace_016.png)
 
 Select the required components
 
-![](images/Eclipse_Marketplace_017.png) 
+![](images/Eclipse_Marketplace_017.png)
 
 Click **Confirm**
 
