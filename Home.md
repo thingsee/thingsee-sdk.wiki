@@ -1,3 +1,3 @@
 Welcome to the thingsee-sdk wiki!
 
-![](images/thingsee-logo-dark.png)
+![](wiki/images/thingsee-logo-dark.png)
