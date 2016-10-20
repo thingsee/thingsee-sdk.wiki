@@ -12,3 +12,4 @@
 	* [Flash](https://github.com/thingsee/thingsee-sdk/wiki/Flash)
 	* [JTAG Debug](https://github.com/thingsee/thingsee-sdk/wiki/JTAG-Debug)
 	* [UART Trace](https://github.com/thingsee/thingsee-sdk/wiki/UART-Trace)
+        * [Different Connectors](https://github.com/thingsee/thingsee-sdk/wiki/Use-of-Different-Connectors-and-Clouds-with-Thingsee)
